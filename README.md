@@ -20,8 +20,8 @@ Zero-dependency interactive CLI & Node.js 20+ ESM library for Linux **tModLoader
 要求：**Node.js >= 20**（开服与 `systemd` 生命周期管理需要 **Linux x86_64 + systemd**；`mod inspect` 支持全平台）。
 
 ```bash
-git clone https://github.com/KoishiVI2035/tml-panel.git
-cd tml-panel
+git clone https://github.com/KoishiVI2035/tmlctl.git
+cd tmlctl
 npm link
 ```
 
@@ -93,7 +93,7 @@ const updates = await tml.checkModUpdates();
 | `STEAMCMD` | `/opt/steamcmd/steamcmd.sh` | `steamcmd.sh` 路径 |
 | `WORLD_BACKUP_KEEP` | `5` | 每个世界滚动保留的 `.tar.gz` 备份份数 |
 
-> 注：旧版 Web 面板历史代码保存在本次重构前的 git 提交历史中，如需回溯可通过 `git log` 检出。
+> 注：旧版 Web 面板（React + Express）已归档至 Release [`v0.1.0-panel`](https://github.com/KoishiVI2035/tmlctl/releases/tag/v0.1.0-panel)。
 
 ## License
 
